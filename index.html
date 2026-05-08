@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Registration Form Validation</h1>
+
+    <div class="box">
+        
+        <form action="" id="myForm">
+            <div class="form-group">
+                <label for="username"><strong>Enter Username:</strong></label><br>
+                <input type="text" name="username" id="username" class="inp" required><br><br>
+                <span class="errorMessage"></span>
+            </div>
+            <div class="form-group">
+                <label for="username"><strong>Enter Email:</strong></label><br>
+                <input type="text" name="email" id="email" class="inp" required><br><br>
+                <span class="errorMessage"></span>
+            </div>
+            <div class="form-group">
+                <label for="username"><strong>Enter Password:</strong></label><br>
+                <input type="text" name="password" id="password" class="inp" required><br><br>
+                <span class="errorMessage"></span>
+            </div>
+            <div class="form-group">
+                <label for="username"><strong>Confirm Password:</strong></label><br>
+                <input type="text" name="confirm" id="confirm" class="inp" required><br><br>
+                <span class="errorMessage"></span>
+            </div><hr>
+            <div class="container">
+                <button type="submit" onclick="validateForm()">Submit Form</button>
+            </div>
+
+        </form>
+    </div>
+</body>
+</html>
